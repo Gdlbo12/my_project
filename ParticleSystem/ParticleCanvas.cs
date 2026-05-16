@@ -41,16 +41,16 @@ namespace ParticleSystem
 
             point1 = new GravityPoint
             {
-                X = 550,
-                Y = 300,
-                Power = 100
+                X = 500,
+                Y = 250,
+                Power = 150
             };
 
             point2 = new GravityPoint
             {
-                X = 350,
-                Y = 300,
-                Power = 100
+                X = 300,
+                Y = 350,
+                Power = 150
             };
 
             emitter.impactPoints.Add(point1);
