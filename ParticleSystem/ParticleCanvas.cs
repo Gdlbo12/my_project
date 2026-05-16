@@ -31,8 +31,8 @@ namespace ParticleSystem
                 ColorFrom = Colors.Gold,
                 ColorTo = Color.FromArgb(0, 255, 0, 0),
                 ParticlesPerTick = 10,
-                MousePositionX = 450,
-                MousePositionY = 300,
+                MousePositionX = 400,
+                MousePositionY = 350,
                 CircularRadius = 100,
                 RotationSpeed = 2
             };
