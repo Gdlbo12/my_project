@@ -3,7 +3,7 @@
         xmlns:local="clr-namespace:ParticleSystem"
         x:Class="ParticleSystem.MainWindow"
         Title="Particle System"
-        Width="900" Height="700"
+        Width="960" Height="720"
         Background="Black"
         WindowStartupLocation="CenterScreen">
 
