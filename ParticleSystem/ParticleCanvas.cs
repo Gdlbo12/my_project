@@ -33,7 +33,7 @@ namespace ParticleSystem
                 ParticlesPerTick = 10,
                 MousePositionX = 400,
                 MousePositionY = 350,
-                CircularRadius = 100,
+                CircularRadius = 120,
                 RotationSpeed = 2
             };
 
